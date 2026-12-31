@@ -293,7 +293,7 @@ h2[id] { scroll-margin-top: 24px; }
 .content h2:target { border-color: #fcae68; color: #fcae68; }
 .lead { color: #f1e7d9; margin: 20px 0; }
 .rate-year { margin: .4em 0; color: #fcae68; font-size: 15px; }
-.fee { display: inline-block; color: #fcae68; font-size: .82em; font-weight: 500; }
+.fee { display: inline-block; color: #fcae68; font-size: .82em; font-weight: 500; white-space: nowrap; }
 .toc {
   color: #ead8c3;
   border-block: 1px solid var(--line);
@@ -309,7 +309,8 @@ h2[id] { scroll-margin-top: 24px; }
   .wrap { padding-top: 22px; }
   h1 { font-size: 25px; }
   .content h2 { font-size: 21px; }
-  .fee { display: block; margin-top: .25em; }
+  .content h2:has(.fee) { display: flex; align-items: baseline; gap: .35em; }
+  .content h2 .fee { flex: none; }
   .content .svc-head { flex-wrap: wrap; align-items: baseline; gap: 8px; }
   .content .svc-more { padding: 6px 0; }
 }
