@@ -406,6 +406,7 @@ h2[id] { scroll-margin-top: 24px; }
   border-radius: 12px;
   padding: 14px 18px 12px;
   background: #442f1c;
+  text-align: center;
 }
 .lx-price .t {
   display: block;

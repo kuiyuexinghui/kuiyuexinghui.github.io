@@ -2,7 +2,7 @@
 (() => {
   const tokens = new Map([
     ["kuiyuexinghui.github.io", ""],
-    // 确认 Pages 正式域名后，在这里添加对应的域名和 token。
+    ["kuiyuexinghui.pages.dev", "397d284ef00a43b289c355f936f24ebf"],
   ]);
   const token = tokens.get(location.hostname);
   if (!token) return;
