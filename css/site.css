@@ -169,7 +169,7 @@ body {
   .site-footer a { font-size: 16px; }
   .journal a { padding-block: 20px; }
   .journal p { font-size: 14px; line-height: 1.75; }
-  .service-list ul { display: grid; grid-template-columns: minmax(0, 1fr) max-content; gap: 0 8px; }
+  .service-list ul { display: grid; grid-template-columns: minmax(120px, 43%) minmax(0, 1fr); gap: 0 8px; }
   .service-list a { font-size: 15px; gap: 8px; }
   .service-list a::after { display: none; }
 }
@@ -318,7 +318,7 @@ h2[id] { scroll-margin-top: 24px; }
 
 .lx-facts {
   display: grid;
-  grid-template-columns: repeat(3,1fr);
+  grid-template-columns: repeat(2,minmax(0,1fr));
   gap: 12px;
   margin: 20px 0 4px;
 }
@@ -397,7 +397,7 @@ h2[id] { scroll-margin-top: 24px; }
 }
 .lx-prices {
   display: grid;
-  grid-template-columns: repeat(2,1fr);
+  grid-template-columns: repeat(2,minmax(0,1fr));
   gap: 12px;
   margin: 16px 0 6px;
 }
@@ -429,17 +429,11 @@ h2[id] { scroll-margin-top: 24px; }
   margin-left: 4px;
 }
 @media (max-width:560px) {
-  .lx-facts { grid-template-columns: 1fr; }
   .lx-facts .lx-fact {
-    display: grid;
-    grid-template-columns: auto 1fr;
-    column-gap: 12px;
-    align-items: baseline;
-    text-align: left;
-    padding: 10px 16px;
+    padding: 10px 8px;
   }
-  .lx-facts .lx-fact .k { grid-row: span 2; }
-  .lx-steps,.lx-prices { grid-template-columns: 1fr; }
+  .lx-price { padding: 12px 14px; }
+  .lx-steps { grid-template-columns: 1fr; }
 }
 
 .content .brand-image { width: 33.33%; margin: 26px auto; }
