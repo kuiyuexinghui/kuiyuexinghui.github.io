@@ -83,7 +83,7 @@ body {
 .home .site-header { padding: 30px 16px; background: transparent; }
 .home-content { max-width: 1112px; margin: auto; padding-inline: 36px; }
 .preface {
-  --landscape: url("../images/pine-pavilion.webp");
+  --landscape: url("../images/pine-pavilion-79431459.webp");
   background:
     linear-gradient(90deg, #271c13ed 6%, #271c13db 30%, #271c13b8 47%, #271c134d 70%),
     linear-gradient(transparent 60%, #271c1399),
