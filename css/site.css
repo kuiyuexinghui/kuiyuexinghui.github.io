@@ -99,8 +99,7 @@ body {
 .home-content ul { list-style: none; margin: 0; padding: 0; }
 .intro { color: #e2d6c6; margin: 12px 0 0; text-wrap: pretty; }
 .intro span { white-space: nowrap; }
-.journal { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(30px, 4.4vw, 56px); }
-.journal li:first-child { grid-column: 1 / -1; }
+.journal { display: block; }
 .journal li { border-top: 1px solid var(--line); }
 .journal a { display: block; padding-block: 24px; }
 .service-list a::after {
@@ -168,7 +167,6 @@ body {
   .opening { max-width: none; }
   .intro { font-size: 15px; margin-top: 10px; text-wrap: balance; }
   .home-actions > a { font-size: 16px; gap: 8px; }
-  .journal { display: block; }
   .journal a { padding-block: 20px; }
   .journal p { font-size: 14px; line-height: 1.75; }
   .service-list ul { display: grid; grid-template-columns: 1fr 1fr; gap: 0 8px; }
