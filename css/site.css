@@ -169,7 +169,7 @@ body {
   .site-footer a { font-size: 16px; }
   .journal a { padding-block: 20px; }
   .journal p { font-size: 14px; line-height: 1.75; }
-  .service-list ul { display: grid; grid-template-columns: minmax(120px, 43%) minmax(0, 1fr); gap: 0 8px; }
+  .service-list ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; }
   .service-list a { font-size: 15px; gap: 8px; }
   .service-list a::after { display: none; }
 }
