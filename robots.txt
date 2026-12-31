@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kuiyuexinghui.github.io/sitemap.xml

@@ -1,0 +1,48 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  color: #27292d;
+  background: #fff;
+  font: 1rem/1.85 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  overflow-wrap: anywhere;
+}
+
+main {
+  max-width: 760px;
+  margin: auto;
+  padding: clamp(24px, 5vw, 56px) clamp(18px, 5vw, 40px) 60px;
+}
+
+header {
+  text-align: center;
+  padding-bottom: 1.25rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid #e3e6e9;
+}
+
+h1, h2 { line-height: 1.45; color: #15171a; }
+h1 { font-size: 1.55rem; margin: 0; }
+h2 { font-size: 1.2rem; margin: 1.8em 0 0.6em; }
+p { margin: 0.75em 0; }
+.dates {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 1.5em;
+  color: #62676f;
+  margin: 0.75em 0 0;
+  font-size: 0.875rem;
+}
+
+blockquote {
+  margin: 1.5em 0;
+  padding: 0.9em 1em;
+  background: #f5f6f8;
+  border-left: 3px solid #8b95a4;
+}
+
+a, .course { color: #185bb1; }
+a { text-underline-offset: 0.2em; }
+.price { display: inline-block; color: #cf1f2e; }
+img { display: block; width: min(220px, 80%); height: auto; margin: 1.5em auto; }
